@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>TV Test Analyzer (Electron)</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f6f7fb; margin:0; padding:16px; }
+    header { display:flex; gap:8px; align-items:center; margin-bottom:12px; }
+    button { padding:8px 12px; border-radius:6px; border:1px solid #ccc; background:#fff; cursor:pointer; }
+    #console { background:#0b0f14; color:#e6e6e6; padding:10px; border-radius:6px; height:420px; overflow:auto; font-family: monospace; white-space:pre-wrap; }
+    .charts { display:flex; gap:12px; margin-top:12px; }
+    .chart { width:320px; height:240px; border:1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <header>
+    <button id="btnStartServer">Start Server</button>
+    <button id="btnStopServer">Stop Server</button>
+    <button id="btnChooseFlow">Choose Flow</button>
+    <span id="flowPath" style="margin-left:8px;color:#333;"></span>
+    <button id="btnRun">Run Tests</button>
+    <button id="btnGenerate">Analyze & Report</button>
+    <button id="btnOpenChart">Open Chart</button>
+  </header>
+  <div id="console"></div>
+  <div class="charts">
+    <img id="imgBar" class="chart" src="" alt="bar chart">
+    <img id="imgPie" class="chart" src="" alt="pie chart">
+  </div>
+  <script src="./renderer.js"></script>
+</body>
+</html>
