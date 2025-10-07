@@ -23,7 +23,7 @@
 
 4. **Or launch the modern Electron GUI (requires Node.js)**  
    ```bash
-   cd electron_app
+   cd electron
    npm install
    npm start
    ```
